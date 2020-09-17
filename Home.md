@@ -19,7 +19,22 @@ In Label settings ,add on start /onawake / none to do initial Set up , add remov
 ![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/label_settings.png)
 
 Before Add 
+
+***
+
 ![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/before_add.png)
 after that click Add button
 After Add (depending on label setting this may vary)
+
+***
+
 ![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/after_add.png)
+
+ Reassign values ( per object in folder you can set values )
+
+***
+
+![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/reassign_values.png)
+
+After Values Reassigned
+![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/afterreassign.png)
