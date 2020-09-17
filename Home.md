@@ -14,6 +14,10 @@ This will Create a scriptable object inside the folder , select it and check ins
 In inspector Set up folder settings
 ![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/settings.png)
 
+Now Your Scriptable object can be used in Manager To Auto load Manage for both on start / on Awake , Asset set as not auto load cab be loaded on demand by referencing to folder scrriptable found in every folder that became addressable.
+
+follow addressable manager page wiki section for Further how ?
+
 
 
 
