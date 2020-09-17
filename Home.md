@@ -9,13 +9,8 @@ This will Create a scriptable object inside the folder , select it and check ins
 ![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/create.png)
 
 
-Install unity Addressable and Set up 
+In inspector Set up folder settings
 
-right click in any folder in your project 
-
-![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/SetFromFolder.png)
-
-This will Create a scriptable object inside the folder , select it and check inspector!
-![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/create.png)
+![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/FolderSetting.png)
 
 
