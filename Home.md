@@ -11,6 +11,6 @@ This will Create a scriptable object inside the folder , select it and check ins
 
 In inspector Set up folder settings
 
-![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/autoupdate.png)
+![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/settings.png)
 
 
