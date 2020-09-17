@@ -15,6 +15,8 @@ In inspector Set up folder settings
 ![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/settings.png)
 
 
+
+
 In Label settings ,add on start /onawake / none to do initial Set up , add remove extra labels as need and add FolderLabel 
 ![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/label_settings.png)
 
@@ -38,3 +40,9 @@ After Add (depending on label setting this may vary)
 
 After Values Reassigned
 ![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/afterreassign.png)
+
+Check out Two Additional Scriptable object under Asset Data 
+
+***
+
+![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/globalonstartawake.png)
