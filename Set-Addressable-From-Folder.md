@@ -9,11 +9,6 @@ In inspector Set up folder settings
 
 Now Your Scriptable object can be used in Manager To Auto load Manage for both on start / on Awake , Asset set as not auto load cab be loaded on demand by referencing to folder scrriptable found in every folder that became addressable.
 
-follow addressable manager page wiki section for Further how ?
-
-
-
-
 In Label settings ,add on start /onawake / none to do initial Set up , add remove extra labels as need and add FolderLabel 
 ![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/label_settings.png)
 
@@ -43,3 +38,7 @@ Check out Two Additional Scriptable object under Asset Data
 ***
 
 ![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/globalonstartawake.png)
+
+follow addressable manager page wiki section for Further how ?
+***
+
