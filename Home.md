@@ -13,4 +13,5 @@ In inspector Set up folder settings
 
 ![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/settings.png)
 
-
+copy_settings
+![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/copy_settings.png)
