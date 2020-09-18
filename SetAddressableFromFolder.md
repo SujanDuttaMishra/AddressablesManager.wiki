@@ -1,3 +1,4 @@
+# Set Addressable From Folder
 right click in any folder in your project 
 ![](https://raw.githubusercontent.com/SujanDuttaMishra/com.addressablesmanager.core/master/Documentation~/SetFromFolder.png)
 
